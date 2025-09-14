@@ -5,10 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="styles/main.scss">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
-    <h1>Hello, World!</h1>
-    <img src="images/images/backend.png" alt="">
+    <header class="hero">
+        <div class="container">
+            <img class="hero__logo" src="./images/images/ebac_logo.svg" alt="">
+            <p class="hero__text">o maior evento de tecnologias do brasil começa em <span id="contador"></span></p>
+            <div class="info-bar">
+                <ul class="info-bar__infos">
+                    <li class="info-bar__infos__item">
+                        <b>
+                            localização
+                        </b>
+                        caxias do sul - rs
+                    </li>
+                    <li class="info-bar__infos__item">
+                        <b>
+                            preço
+                        </b>
+                        apartir de R$ 99,90
+                    </li>
+                    <li class="info-bar__infos__item">
+                        <b>
+                            quando
+                        </b>
+                        12/12/2025 as 19hrs
+                    </li>
+                </ul>
+                <a href="#" class="button button--primary">garanta sua vaga</a>
+            </div>
+        </div>
+    </header>
+    <section class="event event--frontend event--image-left">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">front-end </h2>
+                    <p class="event__details__description">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam quibusdam ut error nihil cupiditate.
+                    </p>
+            </div>
+            <img class="event__image" src="./images/images/frontend.png" alt="">
+        </div>
+    </section>
+    <section class="event event--ux-ui">
+        <div class="container">
+            <div class="event__details">
+                <h2 class="event__details__title">front-end </h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam quibusdam ut error nihil cupiditate.
+                </p>
+            </div>
+            <img class="event__image" src="./images/images/frontend.png" alt="" data-aos="zoom-in-left">
+        </div>
+    </section>
+    <section class="event event--data-science event--image-left">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">front-end </h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam quibusdam ut error nihil cupiditate.
+                </p>
+            </div>
+            <img class="event__image" src="./images/images/frontend.png" alt="">
+        </div>
+    </section>
+    <section class="event event--backend">
+        <div class="container" data-aos="fade-left">
+            <div class="event__details">
+                <h2 class="event__details__title">front-end </h2>
+                <p class="event__details__description">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam quibusdam ut error nihil cupiditate.
+                </p>
+            </div>
+            <img class="event__image" src="./images/images/frontend.png" alt="">
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="scripts/main.js" type="module"></script>
 </body>
 </html>
